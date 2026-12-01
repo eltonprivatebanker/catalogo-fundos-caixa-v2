@@ -11712,3 +11712,30 @@ Stacktrace:
 [21:35:20] JSON unificado salvo: /home/runner/work/catalogo-fundos-caixa-v2/catalogo-fundos-caixa-v2/data/fundos_unificado.json
 [21:35:20] Histórico JSON unificado salvo: /home/runner/work/catalogo-fundos-caixa-v2/catalogo-fundos-caixa-v2/historico/json/fundos_unificado_20261127.json
 [21:35:20] SUCESSO: 184 fundos consolidados e enriquecidos salvos.
+[02:49:22] INICIANDO ROBÔ SIPII v11 - SIPII + ASSET JSON
+[02:49:22] ETAPA 1 — Coletando URLs dinâmicas (12 páginas CAIXA)...
+[02:49:22]   [CAIXA] renda-fixa → HTTP 403
+[02:49:22]   [CAIXA] referenciados → HTTP 403
+[02:49:22]   [CAIXA] fundo-simples → HTTP 403
+[02:49:22]   [CAIXA] curto-prazo → HTTP 403
+[02:49:22]   [CAIXA] multimercado → HTTP 403
+[02:49:22]   [CAIXA] cambiais → HTTP 403
+[02:49:22]   [CAIXA] fundos-de-acoes → HTTP 403
+[02:49:22]   [CAIXA] fundos-de-indices → HTTP 403
+[02:49:22]   [CAIXA] renda-fixa → HTTP 403
+[02:49:22]   [CAIXA] empresa → HTTP 403
+[02:49:22]   [CAIXA] fmp-fgts → HTTP 403
+[02:49:23]   [CAIXA] rpps → HTTP 403
+[02:49:23] [CAIXA] Total URLs dinâmicas: 0
+[02:49:23] ETAPA 2 — Coletando dados do SIPII...
+[02:49:29] [PF] Abrindo SIPII...
+[02:51:29] [PF] Erro geral: HTTPConnectionPool(host='localhost', port=36311): Read timed out. (read timeout=120)
+[02:54:29] [PJ] Abrindo SIPII...
+[02:56:30] [PJ] Erro geral: HTTPConnectionPool(host='localhost', port=54431): Read timed out. (read timeout=120)
+[02:59:30] [GOV] Abrindo SIPII...
+[03:01:30] [GOV] Erro geral: HTTPConnectionPool(host='localhost', port=52653): Read timed out. (read timeout=120)
+[03:04:30] [RPPS] Abrindo SIPII...
+[03:06:30] [RPPS] Erro geral: HTTPConnectionPool(host='localhost', port=52395): Read timed out. (read timeout=120)
+[03:09:31] [TODOS] Abrindo SIPII...
+[03:11:31] [TODOS] Erro geral: HTTPConnectionPool(host='localhost', port=33153): Read timed out. (read timeout=120)
+[03:14:31] ATENÇÃO: Nenhum dado coletado.
