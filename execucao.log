@@ -11820,3 +11820,30 @@ Stacktrace:
 [21:22:07] [TODOS] Abrindo SIPII...
 [21:24:07] [TODOS] Erro geral: HTTPConnectionPool(host='localhost', port=54685): Read timed out. (read timeout=120)
 [21:27:07] ATENÇÃO: Nenhum dado coletado.
+[02:25:01] INICIANDO ROBÔ SIPII v11 - SIPII + ASSET JSON
+[02:25:01] ETAPA 1 — Coletando URLs dinâmicas (12 páginas CAIXA)...
+[02:25:02]   [CAIXA] renda-fixa → HTTP 403
+[02:25:02]   [CAIXA] referenciados → HTTP 403
+[02:25:02]   [CAIXA] fundo-simples → HTTP 403
+[02:25:02]   [CAIXA] curto-prazo → HTTP 403
+[02:25:02]   [CAIXA] multimercado → HTTP 403
+[02:25:02]   [CAIXA] cambiais → HTTP 403
+[02:25:02]   [CAIXA] fundos-de-acoes → HTTP 403
+[02:25:02]   [CAIXA] fundos-de-indices → HTTP 403
+[02:25:02]   [CAIXA] renda-fixa → HTTP 403
+[02:25:02]   [CAIXA] empresa → HTTP 403
+[02:25:02]   [CAIXA] fmp-fgts → HTTP 403
+[02:25:02]   [CAIXA] rpps → HTTP 403
+[02:25:02] [CAIXA] Total URLs dinâmicas: 0
+[02:25:02] ETAPA 2 — Coletando dados do SIPII...
+[02:25:09] [PF] Abrindo SIPII...
+[02:27:09] [PF] Erro geral: HTTPConnectionPool(host='localhost', port=55929): Read timed out. (read timeout=120)
+[02:30:09] [PJ] Abrindo SIPII...
+[02:32:09] [PJ] Erro geral: HTTPConnectionPool(host='localhost', port=42025): Read timed out. (read timeout=120)
+[02:35:10] [GOV] Abrindo SIPII...
+[02:37:10] [GOV] Erro geral: HTTPConnectionPool(host='localhost', port=56375): Read timed out. (read timeout=120)
+[02:40:10] [RPPS] Abrindo SIPII...
+[02:42:10] [RPPS] Erro geral: HTTPConnectionPool(host='localhost', port=52567): Read timed out. (read timeout=120)
+[02:45:11] [TODOS] Abrindo SIPII...
+[02:47:11] [TODOS] Erro geral: HTTPConnectionPool(host='localhost', port=57819): Read timed out. (read timeout=120)
+[02:50:11] ATENÇÃO: Nenhum dado coletado.
