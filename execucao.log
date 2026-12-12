@@ -11928,3 +11928,35 @@ Stacktrace:
 [06:21:31] [TODOS] Abrindo SIPII...
 [06:23:31] [TODOS] Erro geral: HTTPConnectionPool(host='localhost', port=55641): Read timed out. (read timeout=120)
 [06:26:31] ATENÇÃO: Nenhum dado coletado.
+[06:00:05] INICIANDO ROBÔ SIPII v11 - SIPII + ASSET JSON
+[06:00:05] ETAPA 1 — Coletando URLs dinâmicas (12 páginas CAIXA)...
+[06:00:05]   [CAIXA] renda-fixa → HTTP 403
+[06:00:05]   [CAIXA] referenciados → HTTP 403
+[06:00:05]   [CAIXA] fundo-simples → HTTP 403
+[06:00:05]   [CAIXA] curto-prazo → HTTP 403
+[06:00:05]   [CAIXA] multimercado → HTTP 403
+[06:00:05]   [CAIXA] cambiais → HTTP 403
+[06:00:05]   [CAIXA] fundos-de-acoes → HTTP 403
+[06:00:05]   [CAIXA] fundos-de-indices → HTTP 403
+[06:00:05]   [CAIXA] renda-fixa → HTTP 403
+[06:00:05]   [CAIXA] empresa → HTTP 403
+[06:00:05]   [CAIXA] fmp-fgts → HTTP 403
+[06:00:05]   [CAIXA] rpps → HTTP 403
+[06:00:05] [CAIXA] Total URLs dinâmicas: 0
+[06:00:05] ETAPA 2 — Coletando dados do SIPII...
+[06:00:14] [PF] Abrindo SIPII...
+[06:00:21] [PF] Erro geral: Message: Link não encontrado: PESSOA FÍSICA; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+[06:00:21] [PJ] Abrindo SIPII...
+[06:00:28] [PJ] Erro geral: Message: Link não encontrado: PESSOA JURÍDICA; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+[06:00:29] [GOV] Abrindo SIPII...
+[06:00:36] [GOV] Erro geral: Message: Link não encontrado: GOVERNO; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+[06:00:37] [RPPS] Abrindo SIPII...
+[06:00:44] [RPPS] Erro geral: Message: Link não encontrado: RPPS; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+[06:00:45] [TODOS] Abrindo SIPII...
+[06:00:52] [TODOS] Erro geral: Message: Link não encontrado: TODOS; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+[06:00:52] ATENÇÃO: Nenhum dado coletado.
